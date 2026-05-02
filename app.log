@@ -1,0 +1,253 @@
+2026-01-08 16:50:30,042 - INFO - Fetching data from /users, attempt 1
+2026-01-08 16:50:31,495 - INFO - Successfully fetched /users
+2026-01-08 16:50:31,504 - INFO - Found 5 users with even IDs
+2026-01-08 16:50:31,505 - INFO - User: 2 - Ervin Howell
+2026-01-08 16:50:31,506 - INFO - User: 4 - Patricia Lebsack
+2026-01-08 16:50:31,506 - INFO - User: 6 - Mrs. Dennis Schulist
+2026-01-08 16:50:31,508 - INFO - User: 8 - Nicholas Runolfsdottir V
+2026-01-08 16:50:31,508 - INFO - User: 10 - Clementina DuBuque
+2026-01-08 17:48:08,548 - INFO - Fetching data from /users, attempt 1
+2026-01-08 17:48:10,356 - INFO - Successfully fetched /users
+2026-01-08 17:48:10,361 - INFO - Found 5 users with even IDs
+2026-01-08 17:48:10,365 - INFO - Fetching data from users/2/posts, attempt 1
+2026-01-08 17:48:10,366 - INFO - Fetching data from users/4/posts, attempt 1
+2026-01-08 17:48:10,367 - INFO - Fetching data from users/6/posts, attempt 1
+2026-01-08 17:48:10,368 - INFO - Fetching data from users/8/posts, attempt 1
+2026-01-08 17:48:10,370 - INFO - Fetching data from users/10/posts, attempt 1
+2026-01-08 17:48:13,445 - WARNING - Error fetching users/4/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /4/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EE67B10>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:13,445 - WARNING - Error fetching users/2/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /2/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EE67C50>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:13,446 - WARNING - Error fetching users/10/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /10/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EF88050>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:13,446 - WARNING - Error fetching users/8/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /8/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EE67ED0>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:13,446 - WARNING - Error fetching users/6/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /6/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EE67D90>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:13,447 - INFO - Retrying in 1 seconds...
+2026-01-08 17:48:13,447 - INFO - Retrying in 1 seconds...
+2026-01-08 17:48:13,448 - INFO - Retrying in 1 seconds...
+2026-01-08 17:48:13,448 - INFO - Retrying in 1 seconds...
+2026-01-08 17:48:13,449 - INFO - Retrying in 1 seconds...
+2026-01-08 17:48:14,450 - INFO - Fetching data from users/4/posts, attempt 2
+2026-01-08 17:48:14,451 - INFO - Fetching data from users/10/posts, attempt 2
+2026-01-08 17:48:14,451 - INFO - Fetching data from users/2/posts, attempt 2
+2026-01-08 17:48:14,452 - INFO - Fetching data from users/8/posts, attempt 2
+2026-01-08 17:48:14,452 - INFO - Fetching data from users/6/posts, attempt 2
+2026-01-08 17:48:14,454 - WARNING - Error fetching users/4/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /4/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EF88E10>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:14,462 - WARNING - Error fetching users/10/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /10/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EF891D0>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:14,463 - WARNING - Error fetching users/2/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /2/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EF89310>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:14,464 - WARNING - Error fetching users/8/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /8/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EF896D0>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:14,467 - INFO - Retrying in 2 seconds...
+2026-01-08 17:48:14,468 - INFO - Retrying in 2 seconds...
+2026-01-08 17:48:14,475 - INFO - Retrying in 2 seconds...
+2026-01-08 17:48:14,503 - WARNING - Error fetching users/6/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /6/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EF89D10>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:14,505 - INFO - Retrying in 2 seconds...
+2026-01-08 17:48:14,507 - INFO - Retrying in 2 seconds...
+2026-01-08 17:48:16,469 - INFO - Fetching data from users/10/posts, attempt 3
+2026-01-08 17:48:16,472 - WARNING - Error fetching users/10/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /10/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EF8A0D0>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:16,472 - INFO - Retrying in 4 seconds...
+2026-01-08 17:48:16,508 - INFO - Fetching data from users/4/posts, attempt 3
+2026-01-08 17:48:16,508 - INFO - Fetching data from users/8/posts, attempt 3
+2026-01-08 17:48:16,518 - INFO - Fetching data from users/6/posts, attempt 3
+2026-01-08 17:48:16,519 - INFO - Fetching data from users/2/posts, attempt 3
+2026-01-08 17:48:16,521 - WARNING - Error fetching users/4/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /4/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EF8A490>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:16,533 - WARNING - Error fetching users/8/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /8/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EE67D90>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:16,533 - WARNING - Error fetching users/6/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /6/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EE67ED0>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:16,534 - INFO - Retrying in 4 seconds...
+2026-01-08 17:48:16,535 - WARNING - Error fetching users/2/posts: HTTPSConnectionPool(host='jsonplaceholder.typicode.comusers', port=443): Max retries exceeded with url: /2/posts (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023B4EE66FD0>: Failed to resolve 'jsonplaceholder.typicode.comusers' ([Errno 11001] getaddrinfo failed)"))
+2026-01-08 17:48:16,541 - INFO - Retrying in 4 seconds...
+2026-01-08 17:48:16,545 - INFO - Retrying in 4 seconds...
+2026-01-08 17:48:16,553 - INFO - Retrying in 4 seconds...
+2026-01-08 17:48:20,473 - ERROR - Failed to fetch users/10/posts after 3 attempts
+2026-01-08 17:48:20,537 - ERROR - Failed to fetch users/4/posts after 3 attempts
+2026-01-08 17:48:20,550 - ERROR - Failed to fetch users/8/posts after 3 attempts
+2026-01-08 17:48:20,552 - ERROR - Failed to fetch users/6/posts after 3 attempts
+2026-01-08 17:48:20,554 - ERROR - Failed to fetch users/2/posts after 3 attempts
+2026-01-08 17:48:20,567 - INFO - CSV file output.csv generated successfully!
+2026-01-08 21:36:59,584 - INFO - Fetching users, attempt 1
+2026-01-08 21:37:00,143 - INFO - Completed fetch for users
+2026-01-08 21:37:00,147 - INFO - Filtered down to 5 users with even IDs
+2026-01-08 21:37:00,148 - INFO - Fetching users/2/posts, attempt 1
+2026-01-08 21:37:00,149 - INFO - Fetching users/4/posts, attempt 1
+2026-01-08 21:37:00,150 - INFO - Fetching users/6/posts, attempt 1
+2026-01-08 21:37:00,151 - INFO - Fetching users/8/posts, attempt 1
+2026-01-08 21:37:00,154 - INFO - Fetching users/10/posts, attempt 1
+2026-01-08 21:37:00,715 - INFO - Completed fetch for users/2/posts
+2026-01-08 21:37:00,716 - INFO - Fetching posts/20/comments, attempt 1
+2026-01-08 21:37:01,027 - INFO - Completed fetch for users/10/posts
+2026-01-08 21:37:01,073 - INFO - Fetching posts/100/comments, attempt 1
+2026-01-08 21:37:01,077 - INFO - Completed fetch for users/8/posts
+2026-01-08 21:37:01,081 - INFO - Fetching posts/80/comments, attempt 1
+2026-01-08 21:37:01,083 - INFO - Completed fetch for users/6/posts
+2026-01-08 21:37:01,193 - INFO - Fetching posts/60/comments, attempt 1
+2026-01-08 21:37:01,272 - INFO - Completed fetch for users/4/posts
+2026-01-08 21:37:01,284 - INFO - Fetching posts/40/comments, attempt 1
+2026-01-08 21:37:01,286 - INFO - Completed fetch for posts/20/comments
+2026-01-08 21:37:01,287 - INFO - Fetching posts/19/comments, attempt 1
+2026-01-08 21:37:01,619 - INFO - Completed fetch for posts/80/comments
+2026-01-08 21:37:01,620 - INFO - Fetching posts/79/comments, attempt 1
+2026-01-08 21:37:01,628 - INFO - Completed fetch for posts/100/comments
+2026-01-08 21:37:01,630 - INFO - Fetching posts/99/comments, attempt 1
+2026-01-08 21:37:01,777 - INFO - Completed fetch for posts/60/comments
+2026-01-08 21:37:01,780 - INFO - Fetching posts/59/comments, attempt 1
+2026-01-08 21:37:01,798 - INFO - Completed fetch for posts/19/comments
+2026-01-08 21:37:01,799 - INFO - Fetching posts/18/comments, attempt 1
+2026-01-08 21:37:01,812 - INFO - Completed fetch for posts/40/comments
+2026-01-08 21:37:01,815 - INFO - Fetching posts/39/comments, attempt 1
+2026-01-08 21:37:02,132 - INFO - Completed fetch for posts/79/comments
+2026-01-08 21:37:02,132 - INFO - Fetching posts/78/comments, attempt 1
+2026-01-08 21:37:02,146 - INFO - Completed fetch for posts/99/comments
+2026-01-08 21:37:02,148 - INFO - Fetching posts/98/comments, attempt 1
+2026-01-08 21:37:02,283 - INFO - Completed fetch for posts/59/comments
+2026-01-08 21:37:02,284 - INFO - Fetching posts/58/comments, attempt 1
+2026-01-08 21:37:02,302 - INFO - Completed fetch for posts/18/comments
+2026-01-08 21:37:02,310 - INFO - Fetching posts/17/comments, attempt 1
+2026-01-08 21:37:02,373 - INFO - Completed fetch for posts/39/comments
+2026-01-08 21:37:02,374 - INFO - Fetching posts/38/comments, attempt 1
+2026-01-08 21:37:02,645 - INFO - Completed fetch for posts/78/comments
+2026-01-08 21:37:02,647 - INFO - Fetching posts/77/comments, attempt 1
+2026-01-08 21:37:02,702 - INFO - Completed fetch for posts/98/comments
+2026-01-08 21:37:02,703 - INFO - Fetching posts/97/comments, attempt 1
+2026-01-08 21:37:02,842 - INFO - Completed fetch for posts/58/comments
+2026-01-08 21:37:02,843 - INFO - Fetching posts/57/comments, attempt 1
+2026-01-08 21:37:02,863 - INFO - Completed fetch for posts/17/comments
+2026-01-08 21:37:02,864 - INFO - Fetching posts/16/comments, attempt 1
+2026-01-08 21:37:02,890 - INFO - Completed fetch for posts/38/comments
+2026-01-08 21:37:02,891 - INFO - Fetching posts/37/comments, attempt 1
+2026-01-08 21:37:03,131 - INFO - Completed fetch for posts/57/comments
+2026-01-08 21:37:03,131 - INFO - Fetching posts/56/comments, attempt 1
+2026-01-08 21:37:03,143 - INFO - Completed fetch for posts/16/comments
+2026-01-08 21:37:03,164 - INFO - Completed fetch for posts/77/comments
+2026-01-08 21:37:03,165 - INFO - Fetching posts/76/comments, attempt 1
+2026-01-08 21:37:03,184 - INFO - Completed fetch for posts/37/comments
+2026-01-08 21:37:03,185 - INFO - Fetching posts/36/comments, attempt 1
+2026-01-08 21:37:03,214 - INFO - Completed fetch for posts/97/comments
+2026-01-08 21:37:03,219 - INFO - Fetching posts/96/comments, attempt 1
+2026-01-08 21:37:03,447 - INFO - Completed fetch for posts/76/comments
+2026-01-08 21:37:03,507 - INFO - Completed fetch for posts/36/comments
+2026-01-08 21:37:03,636 - INFO - Completed fetch for posts/56/comments
+2026-01-08 21:37:03,773 - INFO - Completed fetch for posts/96/comments
+2026-01-08 21:37:29,160 - INFO - Fetching users, attempt 1
+2026-01-08 21:37:29,258 - INFO - Completed fetch for users
+2026-01-08 21:37:29,259 - INFO - Filtered down to 5 users with even IDs
+2026-01-08 21:37:29,259 - INFO - Fetching users/2/posts, attempt 1
+2026-01-08 21:37:29,260 - INFO - Fetching users/4/posts, attempt 1
+2026-01-08 21:37:29,261 - INFO - Fetching users/6/posts, attempt 1
+2026-01-08 21:37:29,262 - INFO - Fetching users/8/posts, attempt 1
+2026-01-08 21:37:29,263 - INFO - Fetching users/10/posts, attempt 1
+2026-01-08 21:37:29,788 - INFO - Completed fetch for users/6/posts
+2026-01-08 21:37:29,789 - INFO - Fetching posts/60/comments, attempt 1
+2026-01-08 21:37:29,790 - INFO - Completed fetch for users/4/posts
+2026-01-08 21:37:29,791 - INFO - Fetching posts/40/comments, attempt 1
+2026-01-08 21:37:29,795 - INFO - Completed fetch for users/8/posts
+2026-01-08 21:37:29,796 - INFO - Fetching posts/80/comments, attempt 1
+2026-01-08 21:37:29,829 - INFO - Completed fetch for users/10/posts
+2026-01-08 21:37:29,830 - INFO - Fetching posts/100/comments, attempt 1
+2026-01-08 21:37:29,959 - INFO - Completed fetch for posts/40/comments
+2026-01-08 21:37:29,959 - INFO - Fetching posts/39/comments, attempt 1
+2026-01-08 21:37:29,963 - INFO - Completed fetch for posts/60/comments
+2026-01-08 21:37:29,963 - INFO - Fetching posts/59/comments, attempt 1
+2026-01-08 21:37:29,967 - INFO - Completed fetch for posts/80/comments
+2026-01-08 21:37:29,968 - INFO - Fetching posts/79/comments, attempt 1
+2026-01-08 21:37:29,999 - INFO - Completed fetch for posts/100/comments
+2026-01-08 21:37:30,000 - INFO - Fetching posts/99/comments, attempt 1
+2026-01-08 21:37:30,131 - INFO - Completed fetch for posts/59/comments
+2026-01-08 21:37:30,163 - INFO - Fetching posts/58/comments, attempt 1
+2026-01-08 21:37:30,167 - INFO - Completed fetch for posts/39/comments
+2026-01-08 21:37:30,258 - INFO - Fetching posts/38/comments, attempt 1
+2026-01-08 21:37:30,352 - INFO - Completed fetch for posts/79/comments
+2026-01-08 21:37:30,443 - INFO - Fetching posts/78/comments, attempt 1
+2026-01-08 21:37:30,512 - INFO - Completed fetch for posts/99/comments
+2026-01-08 21:37:30,531 - INFO - Fetching posts/98/comments, attempt 1
+2026-01-08 21:37:30,536 - INFO - Completed fetch for posts/58/comments
+2026-01-08 21:37:30,553 - INFO - Fetching posts/57/comments, attempt 1
+2026-01-08 21:37:30,561 - INFO - Completed fetch for posts/38/comments
+2026-01-08 21:37:30,563 - INFO - Fetching posts/37/comments, attempt 1
+2026-01-08 21:37:30,639 - INFO - Completed fetch for users/2/posts
+2026-01-08 21:37:30,639 - INFO - Fetching posts/20/comments, attempt 1
+2026-01-08 21:37:30,677 - INFO - Completed fetch for posts/78/comments
+2026-01-08 21:37:30,679 - INFO - Fetching posts/77/comments, attempt 1
+2026-01-08 21:37:30,703 - INFO - Completed fetch for posts/98/comments
+2026-01-08 21:37:30,718 - INFO - Fetching posts/97/comments, attempt 1
+2026-01-08 21:37:30,726 - INFO - Completed fetch for posts/57/comments
+2026-01-08 21:37:30,727 - INFO - Fetching posts/56/comments, attempt 1
+2026-01-08 21:37:30,729 - INFO - Completed fetch for posts/37/comments
+2026-01-08 21:37:30,731 - INFO - Fetching posts/36/comments, attempt 1
+2026-01-08 21:37:30,847 - INFO - Completed fetch for posts/77/comments
+2026-01-08 21:37:30,848 - INFO - Fetching posts/76/comments, attempt 1
+2026-01-08 21:37:30,892 - INFO - Completed fetch for posts/97/comments
+2026-01-08 21:37:30,892 - INFO - Fetching posts/96/comments, attempt 1
+2026-01-08 21:37:30,896 - INFO - Completed fetch for posts/56/comments
+2026-01-08 21:37:30,900 - INFO - Completed fetch for posts/36/comments
+2026-01-08 21:37:31,016 - INFO - Completed fetch for posts/76/comments
+2026-01-08 21:37:31,066 - INFO - Completed fetch for posts/96/comments
+2026-01-08 21:37:31,084 - INFO - Completed fetch for posts/20/comments
+2026-01-08 21:37:31,085 - INFO - Fetching posts/19/comments, attempt 1
+2026-01-08 21:37:31,251 - INFO - Completed fetch for posts/19/comments
+2026-01-08 21:37:31,251 - INFO - Fetching posts/18/comments, attempt 1
+2026-01-08 21:37:31,425 - INFO - Completed fetch for posts/18/comments
+2026-01-08 21:37:31,434 - INFO - Fetching posts/17/comments, attempt 1
+2026-01-08 21:37:31,607 - INFO - Completed fetch for posts/17/comments
+2026-01-08 21:37:31,607 - INFO - Fetching posts/16/comments, attempt 1
+2026-01-08 21:37:31,781 - INFO - Completed fetch for posts/16/comments
+2026-01-08 21:37:31,786 - INFO - output.csv created successfully
+2026-01-08 21:52:53,734 - INFO - Fetching users, attempt 1
+2026-01-08 21:52:54,329 - INFO - Completed fetch for users
+2026-01-08 21:52:54,329 - INFO - Filtered down to 5 users with even IDs
+2026-01-08 21:52:54,330 - INFO - Fetching users/2/posts, attempt 1
+2026-01-08 21:52:54,331 - INFO - Fetching users/4/posts, attempt 1
+2026-01-08 21:52:54,332 - INFO - Fetching users/6/posts, attempt 1
+2026-01-08 21:52:54,332 - INFO - Fetching users/8/posts, attempt 1
+2026-01-08 21:52:54,333 - INFO - Fetching users/10/posts, attempt 1
+2026-01-08 21:52:54,504 - INFO - Completed fetch for users/2/posts
+2026-01-08 21:52:54,504 - INFO - Fetching posts/20/comments, attempt 1
+2026-01-08 21:52:54,685 - INFO - Completed fetch for posts/20/comments
+2026-01-08 21:52:54,685 - INFO - Fetching posts/19/comments, attempt 1
+2026-01-08 21:52:54,872 - INFO - Completed fetch for users/6/posts
+2026-01-08 21:52:54,873 - INFO - Fetching posts/60/comments, attempt 1
+2026-01-08 21:52:54,876 - INFO - Completed fetch for posts/19/comments
+2026-01-08 21:52:54,878 - INFO - Fetching posts/18/comments, attempt 1
+2026-01-08 21:52:54,882 - INFO - Completed fetch for users/8/posts
+2026-01-08 21:52:54,883 - INFO - Fetching posts/80/comments, attempt 1
+2026-01-08 21:52:54,891 - INFO - Completed fetch for users/10/posts
+2026-01-08 21:52:54,895 - INFO - Fetching posts/100/comments, attempt 1
+2026-01-08 21:52:55,045 - INFO - Completed fetch for posts/60/comments
+2026-01-08 21:52:55,045 - INFO - Fetching posts/59/comments, attempt 1
+2026-01-08 21:52:55,058 - INFO - Completed fetch for posts/80/comments
+2026-01-08 21:52:55,059 - INFO - Fetching posts/79/comments, attempt 1
+2026-01-08 21:52:55,063 - INFO - Completed fetch for posts/18/comments
+2026-01-08 21:52:55,064 - INFO - Fetching posts/17/comments, attempt 1
+2026-01-08 21:52:55,071 - INFO - Completed fetch for posts/100/comments
+2026-01-08 21:52:55,072 - INFO - Fetching posts/99/comments, attempt 1
+2026-01-08 21:52:55,229 - INFO - Completed fetch for posts/79/comments
+2026-01-08 21:52:55,230 - INFO - Fetching posts/78/comments, attempt 1
+2026-01-08 21:52:55,239 - INFO - Completed fetch for posts/17/comments
+2026-01-08 21:52:55,246 - INFO - Fetching posts/16/comments, attempt 1
+2026-01-08 21:52:55,248 - INFO - Completed fetch for posts/99/comments
+2026-01-08 21:52:55,250 - INFO - Fetching posts/98/comments, attempt 1
+2026-01-08 21:52:55,406 - INFO - Completed fetch for posts/78/comments
+2026-01-08 21:52:55,407 - INFO - Fetching posts/77/comments, attempt 1
+2026-01-08 21:52:55,415 - INFO - Completed fetch for posts/16/comments
+2026-01-08 21:52:55,422 - INFO - Completed fetch for posts/98/comments
+2026-01-08 21:52:55,423 - INFO - Fetching posts/97/comments, attempt 1
+2026-01-08 21:52:55,580 - INFO - Completed fetch for posts/77/comments
+2026-01-08 21:52:55,580 - INFO - Fetching posts/76/comments, attempt 1
+2026-01-08 21:52:55,593 - INFO - Completed fetch for posts/97/comments
+2026-01-08 21:52:55,594 - INFO - Fetching posts/96/comments, attempt 1
+2026-01-08 21:52:55,755 - INFO - Completed fetch for posts/76/comments
+2026-01-08 21:52:55,756 - INFO - Completed fetch for users/4/posts
+2026-01-08 21:52:55,757 - INFO - Fetching posts/40/comments, attempt 1
+2026-01-08 21:52:55,767 - INFO - Completed fetch for posts/96/comments
+2026-01-08 21:52:55,833 - INFO - Completed fetch for posts/59/comments
+2026-01-08 21:52:55,834 - INFO - Fetching posts/58/comments, attempt 1
+2026-01-08 21:52:55,930 - INFO - Completed fetch for posts/40/comments
+2026-01-08 21:52:55,930 - INFO - Fetching posts/39/comments, attempt 1
+2026-01-08 21:52:56,005 - INFO - Completed fetch for posts/58/comments
+2026-01-08 21:52:56,006 - INFO - Fetching posts/57/comments, attempt 1
+2026-01-08 21:52:56,178 - INFO - Completed fetch for posts/57/comments
+2026-01-08 21:52:56,183 - INFO - Fetching posts/56/comments, attempt 1
+2026-01-08 21:52:56,358 - INFO - Completed fetch for posts/56/comments
+2026-01-08 21:52:57,305 - INFO - Completed fetch for posts/39/comments
+2026-01-08 21:52:57,306 - INFO - Fetching posts/38/comments, attempt 1
+2026-01-08 21:52:57,481 - INFO - Completed fetch for posts/38/comments
+2026-01-08 21:52:57,482 - INFO - Fetching posts/37/comments, attempt 1
+2026-01-08 21:52:57,654 - INFO - Completed fetch for posts/37/comments
+2026-01-08 21:52:57,655 - INFO - Fetching posts/36/comments, attempt 1
+2026-01-08 21:52:57,824 - INFO - Completed fetch for posts/36/comments
+2026-01-08 21:52:57,828 - INFO - output.csv created successfully!
